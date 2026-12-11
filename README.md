@@ -1,4 +1,4 @@
-# Task 10 – FastAPI Relationships: To-Do Management API
+# FastAPI Relationships: To-Do Management API
 
 ## Project Overview
 
